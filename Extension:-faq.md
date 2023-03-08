@@ -4,7 +4,7 @@
 
 ### Options
 
-- `database: DatabaseOptions`: The [database configuration](https://github.com/MinecraftCommands/commanderbot/wiki/Database-configuration). This must be set explicitly, as it otherwise defaults to an in-memory cache that does not persist data.
+- `database: DatabaseOptions`: The [database configuration]. This must be set explicitly, as it otherwise defaults to an in-memory cache that does not persist data.
 - `allow_prefix: bool = True`: Whether to allow FAQ queries using a shortcut prefix pattern.
 - `allow_match: bool = True`: Whether to allow FAQ queries using an inline match pattern.
 - `match_cap: int = 3`: The maximum number of FAQs returned by an inline match.
