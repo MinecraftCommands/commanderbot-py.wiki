@@ -77,3 +77,5 @@ Shows/sets/clears the guild's FAQ shortcut prefix pattern. This allows FAQs to b
 > `faqs options match show|set|clear <match>`
 
 Shows/sets/clears the guild's FAQ inline match pattern (regex). If set, every message will be scanned for FAQ queries using the `match` pattern and up to `match_cap` resulting FAQs will be returned. Empty queries will be silently ignored.
+
+[database configuration]: ./Database-configuration
