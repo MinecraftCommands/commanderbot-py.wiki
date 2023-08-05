@@ -10,7 +10,6 @@ Welcome to the `commanderbot-py` wiki!
 - `help_chat`
 - `invite`
 - `jira`
-- `kick`
 - `mccq`
 - [`pack`](./Extension:-pack)
 - `ping`
